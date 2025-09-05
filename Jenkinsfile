@@ -7,6 +7,7 @@ pipeline{
                    sh """
 				      echo ${email}
 					  echo ${emailpasswd}
+	                  echo "Testing Jenkins File"
 				   """
 				}
 			}
